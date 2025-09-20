@@ -5,7 +5,7 @@ import numpy as np
 app = Flask(__name__)
 
 # Load trained model
-with open("linear_regression.pkl", "rb") as file:
+with open("linear_regression.pk1", "wb") as file:
     model = pickle.load(file)
 
 @app.route('/')
