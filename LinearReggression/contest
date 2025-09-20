@@ -1,0 +1,8 @@
+
+t = int(input())  # Line 1
+
+for _ in range(t):  # Line 2
+    n, m, x, y = map(int, input().split())  # Line 3
+    input()  # Line 4
+    input()  # Line 5
+    print(n + m) 
